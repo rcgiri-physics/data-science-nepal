@@ -221,6 +221,25 @@ class Runner:
         return table_output(result) if result is not None else ""
 
 
+GOALS = re.compile(r"\*\*What you will be able to do\*\*\n\n((?:\* .*\n(?:  .*\n)*)+)")
+
+
+def add_self_check(md_text: str) -> str:
+    """Add a self-check table before the practice exercises, built from the chapter's own "I can…" goals, so learners
+    rate themselves against the unit outcomes before they practise."""
+    m = GOALS.search(md_text)
+    at = md_text.find("\n## Practice exercises")
+    if not m or at < 0:
+        return md_text
+    goals = [" ".join(g.split()) for g in re.split(r"^\* ", m.group(1), flags=re.M) if g.strip()]
+    rows = "\n".join(f"| {g.replace('|', '/')} | ☐ | ☐ | ☐ |" for g in goals)
+    block = ("\n## Self-check\n\nTick one box for each goal. Be honest: this is for you, not for marks.\n\n"
+             "| Goal | Yes | Nearly | Not yet |\n|---|:---:|:---:|:---:|\n" + rows + "\n\n"
+             "For every *Not yet*: reread that part of the chapter, redo its **Check** questions, then try the ★ practice "
+             "exercises. Still stuck? Ask a classmate or your teacher.\n")
+    return md_text[:at] + "\n" + block + md_text[at:]
+
+
 def describe_figure(fig) -> str:
     """Alt text for a chart drawn by chapter code, built from what the chart says about itself: its kind, title and
     axis labels. The code block just above it (and its explanation) carries the rest for a screen-reader user."""
@@ -418,7 +437,7 @@ def build_html(edition: str, runner: Runner | None, pages: dict[str, int] | None
         else:
             raw = item["path"].read_text(encoding="utf-8")
             if item["path"].name == "chapter.md":
-                raw = with_outputs(raw, runner)
+                raw = add_self_check(with_outputs(raw, runner))
             raw = inline_images(raw, item["path"].parent)
             md_text = shift_headings(raw, item["shift"], item.get("title"))
         body, heads = to_html(md_text, prefix=f"s{k}-")

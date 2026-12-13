@@ -21,7 +21,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from build_book import Runner, shift_headings, with_outputs
+from build_book import Runner, add_self_check, shift_headings, with_outputs
 from quizzes import answers_page, gift, quiz_page
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -65,7 +65,7 @@ def add_quizzes() -> None:
         (staged / "quiz-answers.md").write_text(answers_page(unit), encoding="utf-8")
         (staged / "quiz.gift").write_text(gift(unit), encoding="utf-8")
         chapter = staged / "chapter.md"
-        text = chapter.read_text(encoding="utf-8").rstrip("\n")
+        text = add_self_check(chapter.read_text(encoding="utf-8")).rstrip("\n")
         chapter.write_text(text + "\n\n**Unit quiz:** [printable quiz](quiz.md) · [answer key](quiz-answers.md)\n",
                            encoding="utf-8")
 
