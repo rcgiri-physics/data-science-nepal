@@ -7,6 +7,8 @@ All notable changes to this course are listed here, newest first. Versions follo
 ## Unreleased
 
 ### Added
+- A self-check table before the practice exercises in every chapter (book and website), built from the chapter's own
+  "I can…" goals, with Yes / Nearly / Not yet boxes and what to do for each Not yet.
 - 120 multiple-choice questions (3 per unit), each built around a common misconception from the teacher guide, with
   a one-line explanation. `quiz.yml` now supports `type: choice`.
 - A printable quiz page and an answer key for every unit on the website, linked from the chapter, plus a Moodle
