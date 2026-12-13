@@ -62,3 +62,36 @@ questions:
   type: short
   question: Why keep the original column?
   answer: So changes are reversible and checkable.
+- id: c1
+  lesson: 1
+  type: choice
+  question: A height column has the value -99. What is it most likely to be?
+  options:
+  - A very short student
+  - The average height
+  - An error code meaning 'missing'
+  - A negative measurement
+  answer: An error code meaning 'missing'
+  why: Codes like -99 or 999 often mean missing. Treat them as missing, not as real values.
+- id: c2
+  lesson: 1
+  type: choice
+  question: Many rows have a missing income. What is the best first step?
+  options:
+  - Ignore it
+  - Delete every row with a missing value
+  - Look at which rows are missing and why, then decide and record it
+  - Fill every gap with 0
+  answer: Look at which rows are missing and why, then decide and record it
+  why: Missingness can itself be a pattern. Investigate, decide, and write the decision in the cleaning log.
+- id: c3
+  lesson: 2
+  type: choice
+  question: A district column has 'Kathmandu', 'kathmandu' and 'Kathmandu ' (with a space). What should you do?
+  options:
+  - Nothing; they are different districts
+  - Make them consistent (same case, no extra spaces) and log the change
+  - Delete these rows
+  - Translate them to Nepali
+  answer: Make them consistent (same case, no extra spaces) and log the change
+  why: Inconsistent spellings split one group into several. Standardise and record what you changed.

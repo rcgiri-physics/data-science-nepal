@@ -47,3 +47,36 @@ questions:
   type: short
   question: Positive anomaly means…
   answer: Warmer than usual.
+- id: c1
+  lesson: 1
+  type: choice
+  question: One month was the hottest on record. Does that alone prove climate change?
+  options:
+  - 'No: climate is the long-run pattern over decades, not one month''s weather'
+  - 'Yes'
+  - Only if it was in summer
+  - Yes, if it was in Kathmandu
+  answer: 'No: climate is the long-run pattern over decades, not one month''s weather'
+  why: Weather varies month to month. Climate is judged from long series.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Why is a trend line fitted to 5 years of temperatures unreliable?
+  options:
+  - It is always reliable
+  - Year-to-year noise can easily create or hide a trend in so few points
+  - Five years is too much data
+  - Trend lines need monthly data
+  answer: Year-to-year noise can easily create or hide a trend in so few points
+  why: Short series are dominated by noise; longer series show trends more reliably.
+- id: c3
+  lesson: 3
+  type: choice
+  question: What is an anomaly in a temperature series?
+  options:
+  - A missing value
+  - The difference from a baseline average, such as 1991–2020
+  - The highest value ever
+  - A data entry error
+  answer: The difference from a baseline average, such as 1991–2020
+  why: Anomalies compare each value with a reference average.

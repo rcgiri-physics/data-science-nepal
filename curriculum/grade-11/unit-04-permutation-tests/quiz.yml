@@ -47,3 +47,36 @@ questions:
   type: short
   question: What else to report?
   answer: Effect size, interval, how data were collected.
+- id: c1
+  lesson: 3
+  type: choice
+  question: A permutation test gives p = 0.001. What does this mean?
+  options:
+  - There is a 0.1% chance the result is right
+  - The difference is large and important
+  - The groups are identical
+  - A difference this big would rarely appear by chance shuffling alone
+  answer: A difference this big would rarely appear by chance shuffling alone
+  why: A small p-value says the pattern is unlikely by chance; it says nothing about size or importance.
+- id: c2
+  lesson: 3
+  type: choice
+  question: A test gives p = 0.40. What can you conclude?
+  options:
+  - The test failed
+  - There is definitely no difference
+  - The difference is 40%
+  - The data do not show strong evidence of a difference
+  answer: The data do not show strong evidence of a difference
+  why: A large p-value means not enough evidence. It does not prove 'no difference'.
+- id: c3
+  lesson: 2
+  type: choice
+  question: In a permutation test, what do we shuffle?
+  options:
+  - The values themselves, changing them
+  - The group labels, to see what differences chance alone produces
+  - The column names
+  - The order of the code
+  answer: The group labels, to see what differences chance alone produces
+  why: Shuffling labels imitates a world where group makes no difference.

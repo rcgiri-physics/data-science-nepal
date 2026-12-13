@@ -47,3 +47,36 @@ questions:
   type: short
   question: What is the first thing you check on a graph?
   answer: 'The axes: what is measured and where they start.'
+- id: c1
+  lesson: 1
+  type: choice
+  question: Which graph suits 'minutes each student took to reach school'?
+  options:
+  - Line graph with students on the x-axis
+  - Pie chart
+  - Dot plot or histogram
+  - One bar per student
+  answer: Dot plot or histogram
+  why: Travel minutes are numerical values for different students. A pie needs parts of one whole, and a line graph needs time on the x-axis.
+- id: c2
+  lesson: 3
+  type: choice
+  question: Ward A has 52 households with taps and Ward B has 50. A bar chart makes A's bar look twice as tall. Most likely the…
+  options:
+  - bars have the wrong colours
+  - value axis does not start at zero
+  - data are wrong
+  - chart is a pie chart
+  answer: value axis does not start at zero
+  why: With the axis starting at 48, the bars show 4 and 2 units, so A looks twice as big.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Walk 26, bus 5, bicycle 3, motorbike 2 (36 students). How many degrees is the 'walk' slice of a pie chart?
+  options:
+  - 72°
+  - 360°
+  - 26°
+  - 260°
+  answer: 260°
+  why: 26 ÷ 36 × 360° = 260°.

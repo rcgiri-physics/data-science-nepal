@@ -47,3 +47,36 @@ questions:
   type: short
   question: Safe habit?
   answer: Compare row counts before and after joining.
+- id: c1
+  lesson: 1
+  type: choice
+  question: What is the difference between GROUP BY and a window function with PARTITION BY?
+  options:
+  - GROUP BY keeps every row
+  - PARTITION BY deletes rows
+  - None
+  - GROUP BY collapses each group to one row; a window keeps every row and adds a value
+  answer: GROUP BY collapses each group to one row; a window keeps every row and adds a value
+  why: Windows let you rank or compute shares while keeping the original rows.
+- id: c2
+  lesson: 3
+  type: choice
+  question: 'Districts LEFT JOIN schools: a district has no matching schools. What happens to it?'
+  options:
+  - It is dropped
+  - It stays, with NULL in the school columns
+  - The query fails
+  - It is duplicated
+  answer: It stays, with NULL in the school columns
+  why: LEFT JOIN keeps every row of the left table. An INNER JOIN would silently drop it.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Which function gives 1 to the highest value within each province?
+  options:
+  - ORDER BY province
+  - RANK() OVER (PARTITION BY province ORDER BY value DESC)
+  - COUNT(*)
+  - MAX(value)
+  answer: RANK() OVER (PARTITION BY province ORDER BY value DESC)
+  why: RANK with PARTITION BY ranks separately inside each province.

@@ -32,3 +32,36 @@ questions:
   type: short
   question: What goes in the limit box?
   answer: What the data cannot tell us.
+- id: c1
+  lesson: 1
+  type: choice
+  question: What should come first in a data project (PPDAC)?
+  options:
+  - Making charts
+  - Writing the conclusion
+  - Collecting as much data as possible
+  - 'The Problem: a clear question'
+  answer: 'The Problem: a clear question'
+  why: Without a clear question, the plan, data and charts have no direction.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Why does a project poster need a 'what we cannot say' box?
+  options:
+  - To fill empty space
+  - To list the software used
+  - To be honest about the limits of the data and avoid over-claiming
+  - Because teachers require it
+  answer: To be honest about the limits of the data and avoid over-claiming
+  why: Stating limits makes the claim more trustworthy, not less.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Your chart shows Hill districts have higher literacy in the synthetic table. Which conclusion is honest?
+  options:
+  - In this synthetic table, Hill districts have higher median literacy; the numbers are invented, so this says nothing about real Nepal
+  - Hill people are smarter
+  - All Hill districts beat all Terai districts
+  - Literacy is caused by altitude
+  answer: In this synthetic table, Hill districts have higher median literacy; the numbers are invented, so this says nothing about real Nepal
+  why: State what the data show, for which data, and what they cannot show.

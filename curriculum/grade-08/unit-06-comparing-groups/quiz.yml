@@ -47,3 +47,36 @@ questions:
   type: short
   question: Why do headlines sometimes pick the bigger-sounding one?
   answer: To make a change seem more dramatic; always ask which one is used.
+- id: c1
+  lesson: 1
+  type: choice
+  question: Hill-13 has 5,680 people abroad out of 51,855; Terai-09 has 111,228 out of 1,607,726. Which statement is correct?
+  options:
+  - Hill-13 has the higher rate (about 11% against 7%)
+  - They have the same rate
+  - Terai-09 has the higher rate because its count is bigger
+  - Rates cannot be compared between districts
+  answer: Hill-13 has the higher rate (about 11% against 7%)
+  why: 5,680 ÷ 51,855 ≈ 11.0% and 111,228 ÷ 1,607,726 ≈ 6.9%. The smaller count has the higher rate.
+- id: c2
+  lesson: 3
+  type: choice
+  question: Literacy rose from 60% to 66%. Which statement is correct?
+  options:
+  - It rose by 66%
+  - It rose by 6 percentage points (a 10% increase)
+  - It rose by 10 percentage points
+  - It rose by 6%
+  answer: It rose by 6 percentage points (a 10% increase)
+  why: The difference of two percentages is in percentage points (6). As a percent change, 6 ÷ 60 = 10%.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Two dot plots overlap a lot, but their medians differ a little. What can you say?
+  options:
+  - One group is better in every case
+  - The difference is small compared with the variation inside each group
+  - The medians must be wrong
+  - The groups are identical
+  answer: The difference is small compared with the variation inside each group
+  why: When groups overlap a lot, a difference in medians says little about any single case.

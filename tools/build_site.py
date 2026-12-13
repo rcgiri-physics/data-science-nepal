@@ -22,6 +22,7 @@ import tempfile
 from pathlib import Path
 
 from build_book import Runner, shift_headings, with_outputs
+from quizzes import answers_page, gift, quiz_page
 
 ROOT = Path(__file__).resolve().parent.parent
 STAGE = ROOT / ".site_src"
@@ -43,6 +44,7 @@ def stage() -> None:
         shutil.copy(ROOT / f, STAGE / f)
     # README.md is the site home
     (STAGE / "index.md").write_text((ROOT / "README.md").read_text(encoding="utf-8"), encoding="utf-8")
+    add_quizzes()
     for page in STAGE.rglob("*.md"):
         # python-markdown needs a blank line before a list that follows a paragraph line; without it the bullets
         # run into the paragraph as "text: * item * item". The book build fixes this the same way.
@@ -52,6 +54,20 @@ def stage() -> None:
         add_notebook_buttons()
     if "--no-run" not in sys.argv:
         add_outputs()
+
+
+def add_quizzes() -> None:
+    """Each unit gets a printable quiz page, an answer key and a Moodle (GIFT) file, linked from the chapter."""
+    for unit in sorted((ROOT / "curriculum").glob("grade-*/unit-*")):
+        staged = STAGE / unit.relative_to(ROOT)
+        quiz = quiz_page(unit) + "\nFor Moodle: [download this quiz as a GIFT file](quiz.gift) and import it in the question bank.\n"
+        (staged / "quiz.md").write_text(quiz, encoding="utf-8")
+        (staged / "quiz-answers.md").write_text(answers_page(unit), encoding="utf-8")
+        (staged / "quiz.gift").write_text(gift(unit), encoding="utf-8")
+        chapter = staged / "chapter.md"
+        text = chapter.read_text(encoding="utf-8").rstrip("\n")
+        chapter.write_text(text + "\n\n**Unit quiz:** [printable quiz](quiz.md) · [answer key](quiz-answers.md)\n",
+                           encoding="utf-8")
 
 
 NOTEBOOK_LINE = re.compile(r"^\*\*Notebook:\*\* `notebooks/([\w-]+\.ipynb)`", re.M)

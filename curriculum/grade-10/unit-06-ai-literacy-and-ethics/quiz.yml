@@ -47,3 +47,36 @@ questions:
   type: short
   question: Why an oral check?
   answer: To show you understand your work.
+- id: c1
+  lesson: 2
+  type: choice
+  question: An AI chatbot gives a confident answer with a source. What should you do?
+  options:
+  - Trust it because it sounds confident
+  - Copy it into your report
+  - Check the source and the facts yourself
+  - Ask the chatbot if it is sure
+  answer: Check the source and the facts yourself
+  why: Language models generate likely text and can invent facts and sources.
+- id: c2
+  lesson: 2
+  type: choice
+  question: An AI system trained on past hiring decisions rejects more women. Why might this happen?
+  options:
+  - It cannot happen
+  - Women applied less
+  - It learned bias that was in the past data
+  - Computers are always fair
+  answer: It learned bias that was in the past data
+  why: Models repeat patterns in their training data, including unfair ones.
+- id: c3
+  lesson: 3
+  type: choice
+  question: Which use of AI follows the course's AI-use policy?
+  options:
+  - Asking AI to explain a concept, then checking it and saying you used it
+  - Pasting classmates' data into an AI tool
+  - Submitting AI-written answers as your own
+  - Using AI to fill in survey data
+  answer: Asking AI to explain a concept, then checking it and saying you used it
+  why: Explain, don't answer; disclose; verify; protect people.

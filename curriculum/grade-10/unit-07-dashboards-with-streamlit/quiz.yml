@@ -47,3 +47,36 @@ questions:
   type: short
   question: Why test on a phone?
   answer: Many users have only phones.
+- id: c1
+  lesson: 1
+  type: choice
+  question: What makes a good dashboard?
+  options:
+  - As many charts as possible
+  - One clear message, with a few charts that support it
+  - Bright colours everywhere
+  - No titles
+  answer: One clear message, with a few charts that support it
+  why: More charts make it harder to see the point.
+- id: c2
+  lesson: 3
+  type: choice
+  question: A dashboard is interactive. Does that mean its numbers are correct?
+  options:
+  - Yes, if it loads quickly
+  - Only if it has a map
+  - Yes, interactive means checked
+  - 'No: it is only as good as its data and code, so check them'
+  answer: 'No: it is only as good as its data and code, so check them'
+  why: Interactivity does not check the data. Review the calculations.
+- id: c3
+  lesson: 1
+  type: choice
+  question: Why design a dashboard on paper first?
+  options:
+  - It is not useful
+  - Streamlit needs a paper plan
+  - To decide the question, audience and layout before writing code
+  - Paper is cheaper than computers
+  answer: To decide the question, audience and layout before writing code
+  why: Planning first avoids building charts nobody needs.

@@ -47,3 +47,36 @@ questions:
   type: short
   question: Does it prove one causes the other?
   answer: 'No: other factors may drive both.'
+- id: c1
+  lesson: 1
+  type: choice
+  question: Which chart suits the number of districts in each ecological belt?
+  options:
+  - Scatter plot
+  - Bar chart
+  - Line graph
+  - Histogram
+  answer: Bar chart
+  why: Belt is categorical, so one bar per category with gaps. Histograms are for numerical ranges.
+- id: c2
+  lesson: 3
+  type: choice
+  question: A scatter plot shows districts with more schools also have higher literacy. What can you conclude?
+  options:
+  - More schools cause higher literacy
+  - Literacy causes schools to be built
+  - The two are associated; other factors may explain it
+  - Nothing at all
+  answer: The two are associated; other factors may explain it
+  why: Correlation shows a pattern, not proof of cause. Look for other explanations.
+- id: c3
+  lesson: 2
+  type: choice
+  question: In a box plot, what does the length of the box show?
+  options:
+  - 'The interquartile range: the middle 50% of values'
+  - The number of values
+  - The range of all values
+  - The mean plus and minus one
+  answer: 'The interquartile range: the middle 50% of values'
+  why: The box runs from the lower quartile to the upper quartile, so it holds the middle half of the data.

@@ -47,3 +47,36 @@ questions:
   type: short
   question: Whose consent is required?
   answer: The client, data owners and guardians where students appear.
+- id: c1
+  lesson: 1
+  type: choice
+  question: What makes a strong capstone project?
+  options:
+  - The most useful, honest answer to the client's question
+  - The most charts
+  - The longest report
+  - The biggest, most complex model
+  answer: The most useful, honest answer to the client's question
+  why: Success is judged by usefulness to the client, not by model size.
+- id: c2
+  lesson: 1
+  type: choice
+  question: The client gives you student records from their school. Can you share them on GitHub?
+  options:
+  - Yes, it is open source
+  - 'No: follow the data agreement; share only anonymised or synthetic data'
+  - Only the first 100 rows
+  - Yes, if you remove names
+  answer: 'No: follow the data agreement; share only anonymised or synthetic data'
+  why: Real people's data needs agreement and protection; removing names may not be enough.
+- id: c3
+  lesson: 3
+  type: choice
+  question: What should you hand over to the client at the end?
+  options:
+  - Your laptop
+  - Nothing
+  - Only the final number
+  - Results, limitations, and code and instructions they can rerun
+  answer: Results, limitations, and code and instructions they can rerun
+  why: A handover lets the client use, check and repeat the work.

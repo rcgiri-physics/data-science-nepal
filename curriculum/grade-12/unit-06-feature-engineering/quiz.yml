@@ -47,3 +47,36 @@ questions:
   type: short
   question: Pick the simplest set that is…
   answer: About as good as the best.
+- id: c1
+  lesson: 3
+  type: choice
+  question: Adding 50 new features improves training score. Is the model better?
+  options:
+  - Only if it also improves on validation data
+  - Yes, always
+  - Yes, if the features are numbers
+  - No, features never help
+  answer: Only if it also improves on validation data
+  why: More features can add noise and overfitting. Compare feature sets on validation data.
+- id: c2
+  lesson: 1
+  type: choice
+  question: To predict whether a student passes, you include 'final exam mark'. What is wrong?
+  options:
+  - Nothing
+  - 'Leakage: it uses information you won''t have at prediction time'
+  - It is too small
+  - Marks are categorical
+  answer: 'Leakage: it uses information you won''t have at prediction time'
+  why: Features must be available before the outcome is known.
+- id: c3
+  lesson: 2
+  type: choice
+  question: How should a category like belt (Mountain, Hill, Terai) be given to most models?
+  options:
+  - As one-hot (dummy) columns
+  - It should be removed
+  - As the text unchanged
+  - As 1, 2, 3 in that order
+  answer: As one-hot (dummy) columns
+  why: Numbers 1–3 suggest an order and spacing that does not exist; one-hot encoding avoids that.

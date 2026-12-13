@@ -47,3 +47,36 @@ questions:
   type: short
   question: What must the memo include?
   answer: Findings, limits and recommendations.
+- id: c1
+  lesson: 1
+  type: choice
+  question: You remove the 'gender' column from a model. Is the model now fair?
+  options:
+  - 'Yes'
+  - Yes, if accuracy stays high
+  - 'Not necessarily: other features can act as proxies for gender'
+  - Fairness cannot be checked
+  answer: 'Not necessarily: other features can act as proxies for gender'
+  why: Proxies such as subject choices or names can still carry the information.
+- id: c2
+  lesson: 2
+  type: choice
+  question: How do you audit a model for bias?
+  options:
+  - Ask the model
+  - Remove the test set
+  - Compare error rates and outcomes for each group
+  - Check overall accuracy only
+  answer: Compare error rates and outcomes for each group
+  why: Unfairness often hides inside a good overall score.
+- id: c3
+  lesson: 3
+  type: choice
+  question: Is there one correct definition of fairness?
+  options:
+  - 'No: definitions can conflict, so explain which one you chose and why'
+  - Fairness is not about data
+  - Yes, equal accuracy
+  - Yes, equal numbers of each group
+  answer: 'No: definitions can conflict, so explain which one you chose and why'
+  why: Different fairness measures can't all be met at once; the choice must be stated.

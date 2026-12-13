@@ -47,3 +47,36 @@ questions:
   type: short
   question: Why test with small lists?
   answer: You can check the answer by hand.
+- id: c1
+  lesson: 1
+  type: choice
+  question: What is the difference between = and == in Python?
+  options:
+  - == stores a value; = compares
+  - = stores a value in a variable; == asks whether two values are equal
+  - == is only for text
+  - No difference
+  answer: = stores a value in a variable; == asks whether two values are equal
+  why: x = 5 assigns. x == 5 is a comparison that gives True or False.
+- id: c2
+  lesson: 1
+  type: choice
+  question: belts = ['Mountain', 'Hill', 'Terai']. What is belts[1]?
+  options:
+  - '''Terai'''
+  - An error
+  - '''Hill'''
+  - '''Mountain'''
+  answer: '''Hill'''
+  why: Python counts from 0, so index 1 is the second item.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Why does indentation matter in a Python loop?
+  options:
+  - It makes code look nice but does nothing
+  - Python ignores spaces
+  - It decides which lines are inside the loop
+  - It makes the code run faster
+  answer: It decides which lines are inside the loop
+  why: 'Indentation is part of Python''s grammar: indented lines belong to the loop or if-block above.'

@@ -7,6 +7,10 @@ All notable changes to this course are listed here, newest first. Versions follo
 ## Unreleased
 
 ### Added
+- 120 multiple-choice questions (3 per unit), each built around a common misconception from the teacher guide, with
+  a one-line explanation. `quiz.yml` now supports `type: choice`.
+- A printable quiz page and an answer key for every unit on the website, linked from the chapter, plus a Moodle
+  (GIFT) file per unit. `python tools/quizzes.py --gift dist/quiz` writes them all; CI checks every quiz.
 - A spell check (codespell) in CI, configured in `pyproject.toml`.
 - This changelog.
 - Status badges (CI, site, latest release, licences) at the top of the README.

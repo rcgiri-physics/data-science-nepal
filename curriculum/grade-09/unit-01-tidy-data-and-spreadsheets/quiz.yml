@@ -47,3 +47,36 @@ questions:
   type: short
   question: A pivot table in SQL is closest to…
   answer: GROUP BY.
+- id: c1
+  lesson: 1
+  type: choice
+  question: A spreadsheet cell holds '45 min'. What happens when you try to average the column?
+  options:
+  - It is counted as 45 hours
+  - The cell is treated as text, so it is skipped or causes an error
+  - It works normally
+  - The spreadsheet converts it to 45
+  answer: The cell is treated as text, so it is skipped or causes an error
+  why: Typing a unit makes the cell text. Put the unit in the column header instead.
+- id: c2
+  lesson: 3
+  type: choice
+  question: Why should you avoid merged cells and total rows inside the data area?
+  options:
+  - They break sorting, filtering and pivot tables
+  - They change the font
+  - They use too much memory
+  - Spreadsheets do not allow them
+  answer: They break sorting, filtering and pivot tables
+  why: Tidy data has one case per row and nothing else in the data area.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Which formula gives the mean of cells B2 to B37 in most spreadsheets?
+  options:
+  - =SUM(B2:B37)
+  - =MEAN B2-B37
+  - =COUNT(B2:B37)
+  - =AVERAGE(B2:B37)
+  answer: =AVERAGE(B2:B37)
+  why: AVERAGE adds the values and divides by how many there are.

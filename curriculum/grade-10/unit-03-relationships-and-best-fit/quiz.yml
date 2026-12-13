@@ -47,3 +47,36 @@ questions:
   type: short
   question: What design supports causal claims?
   answer: A randomised experiment.
+- id: c1
+  lesson: 3
+  type: choice
+  question: Ice-cream sales and drownings both rise in summer (correlation 0.9). What explains this best?
+  options:
+  - Drowning causes ice-cream sales
+  - The correlation is a mistake
+  - Ice cream causes drowning
+  - A third factor (hot weather) drives both
+  answer: A third factor (hot weather) drives both
+  why: A strong correlation can come from a lurking variable.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Before trusting a line of best fit, what should you check?
+  options:
+  - The colour of the points
+  - The number of decimals
+  - Only the correlation number
+  - The scatter plot and the residuals, to see if a straight line fits
+  answer: The scatter plot and the residuals, to see if a straight line fits
+  why: A line can be fitted to any data. Look at the scatter and residuals first.
+- id: c3
+  lesson: 1
+  type: choice
+  question: A correlation of −0.8 means…
+  options:
+  - one causes the other
+  - a weak positive relationship
+  - no relationship
+  - a strong relationship where one goes up as the other goes down
+  answer: a strong relationship where one goes up as the other goes down
+  why: The sign gives the direction; a size near 1 means a strong linear pattern.

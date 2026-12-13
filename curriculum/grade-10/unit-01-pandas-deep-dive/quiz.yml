@@ -62,3 +62,36 @@ questions:
   type: short
   question: Does smoothing remove real spikes?
   answer: 'It can blur them: check the raw data too.'
+- id: c1
+  lesson: 2
+  type: choice
+  question: A PM2.5 column has 40 missing days out of 730. What is the most honest approach?
+  options:
+  - Copy last year's values
+  - Report how many are missing, then choose a method (drop or fill) and say which
+  - Delete the column
+  - Fill every gap with the overall mean and say nothing
+  answer: Report how many are missing, then choose a method (drop or fill) and say which
+  why: Filling silently hides the problem. State the count and the method.
+- id: c2
+  lesson: 4
+  type: choice
+  question: Compared with a 7-day rolling mean, a 30-day rolling mean of daily PM2.5 is…
+  options:
+  - more jagged
+  - smoother, but slower to show a sudden change
+  - always higher
+  - identical
+  answer: smoother, but slower to show a sudden change
+  why: 'A longer window averages more days: less noise, but short events are flattened and changes show later.'
+- id: c3
+  lesson: 2
+  type: choice
+  question: You drop rows with missing values. What must you report?
+  options:
+  - The file name
+  - How many rows were dropped, because the sample has changed
+  - Only the new mean
+  - Nothing
+  answer: How many rows were dropped, because the sample has changed
+  why: Dropping rows changes who or what is in the data; readers need to know how much.

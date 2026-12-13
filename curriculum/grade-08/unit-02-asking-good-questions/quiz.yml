@@ -47,3 +47,36 @@ questions:
   type: short
   question: Can a large sample still be biased?
   answer: Yes, if the way we choose it favours some people.
+- id: c1
+  lesson: 1
+  type: choice
+  question: Which is a statistical question?
+  options:
+  - How tall am I?
+  - How tall is the school building?
+  - What is the tallest mountain in Nepal?
+  - How tall are Grade 8 students in our school?
+  answer: How tall are Grade 8 students in our school?
+  why: A statistical question expects answers that vary from person to person. The others have one answer.
+- id: c2
+  lesson: 3
+  type: choice
+  question: A radio phone-in gets 5,000 replies to 'Should exams be cancelled?'. Why can't it tell us what all students think?
+  options:
+  - 5,000 is too small
+  - Phone surveys are illegal
+  - Radio listeners are all adults
+  - Only people who chose to call answered, so the sample is biased
+  answer: Only people who chose to call answered, so the sample is biased
+  why: A big sample that chooses itself is still biased. Size does not fix who is missing.
+- id: c3
+  lesson: 2
+  type: choice
+  question: '''Don''t you agree that our school needs a bigger playground?'' What is wrong with this survey question?'
+  options:
+  - It asks for a number
+  - Nothing; it is a fair question
+  - It is too short
+  - It is a leading question that pushes people to say yes
+  answer: It is a leading question that pushes people to say yes
+  why: A leading question suggests the 'right' answer, which biases the results.

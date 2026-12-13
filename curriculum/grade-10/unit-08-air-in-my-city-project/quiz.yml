@@ -32,3 +32,36 @@ questions:
   type: short
   question: Why disclose AI use?
   answer: Honesty and fair assessment.
+- id: c1
+  lesson: 1
+  type: choice
+  question: You have data from one air-quality station. What can you claim?
+  options:
+  - Air quality for the whole city
+  - Air quality for Nepal
+  - Air quality at that station's location
+  - Nothing
+  answer: Air quality at that station's location
+  why: One station measures one place. Say so in your claim.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Where should a health threshold for PM2.5 in your report come from?
+  options:
+  - Any website
+  - A friend
+  - Your memory
+  - The current official source, cited
+  answer: The current official source, cited
+  why: Thresholds change. Check the current official value and cite it.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Your data are synthetic (invented). What must the report say?
+  options:
+  - Nothing
+  - That the numbers are synthetic and are not facts about the real city
+  - Only the station name
+  - That they are official
+  answer: That the numbers are synthetic and are not facts about the real city
+  why: Synthetic numbers must never be presented as real statistics.

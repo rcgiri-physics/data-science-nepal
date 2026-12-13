@@ -47,3 +47,36 @@ questions:
   type: short
   question: Is high R² always good?
   answer: 'No: it depends on purpose and can reflect overfitting.'
+- id: c1
+  lesson: 2
+  type: choice
+  question: In a regression, the coefficient of mother's age is 0.02 kg per year. What does it mean?
+  options:
+  - Mothers gain 0.02 kg a year
+  - The model is wrong
+  - Holding the other variables fixed, birth weight is 0.02 kg higher per year of age on average (an association)
+  - Each extra year causes 0.02 kg more birth weight
+  answer: Holding the other variables fixed, birth weight is 0.02 kg higher per year of age on average (an association)
+  why: Coefficients describe associations given the other variables, not causes.
+- id: c2
+  lesson: 3
+  type: choice
+  question: A model has R² = 0.95. Is it necessarily a good model?
+  options:
+  - Yes, always
+  - Yes, if R² is above 0.5
+  - 'No: check residuals, the meaning of the variables and how it does on new data'
+  - R² is not a measure
+  answer: 'No: check residuals, the meaning of the variables and how it does on new data'
+  why: High R² can hide patterns in residuals, leakage or overfitting.
+- id: c3
+  lesson: 3
+  type: choice
+  question: A residual plot shows a clear curve. What does it suggest?
+  options:
+  - The data are synthetic
+  - A straight-line model misses a curved pattern
+  - There are no residuals
+  - The model fits perfectly
+  answer: A straight-line model misses a curved pattern
+  why: Residuals should look like random noise around zero.

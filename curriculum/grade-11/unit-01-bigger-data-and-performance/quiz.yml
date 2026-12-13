@@ -47,3 +47,36 @@ questions:
   type: short
   question: Which column would you index for WHERE station = 7?
   answer: station.
+- id: c1
+  lesson: 2
+  type: choice
+  question: Why is df['a'] * df['b'] usually much faster than a Python loop over rows?
+  options:
+  - Loops are not allowed in pandas
+  - Column (vectorised) operations run in optimised code in one step
+  - It is not faster
+  - Loops use more colours
+  answer: Column (vectorised) operations run in optimised code in one step
+  why: Vectorised operations avoid running Python code once per row.
+- id: c2
+  lesson: 2
+  type: choice
+  question: A column holds only 'Mountain', 'Hill' and 'Terai' for a million rows. Which type saves memory?
+  options:
+  - string with spaces
+  - float64
+  - Python list
+  - category
+  answer: category
+  why: The category type stores each label once and small codes for each row.
+- id: c3
+  lesson: 3
+  type: choice
+  question: What does an index on a database column do?
+  options:
+  - Makes lookups on that column faster
+  - Sorts the table forever
+  - Encrypts the column
+  - Deletes duplicate rows
+  answer: Makes lookups on that column faster
+  why: 'An index is like a book''s index: it finds rows without scanning everything.'

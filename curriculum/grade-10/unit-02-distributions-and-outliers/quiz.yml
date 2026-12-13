@@ -47,3 +47,36 @@ questions:
   type: short
   question: What must you record?
   answer: The rule, the decision and the reason.
+- id: c1
+  lesson: 3
+  type: choice
+  question: An outlier appears in your data. What should you do first?
+  options:
+  - 'Investigate: is it an error or a real, important value?'
+  - Delete it automatically
+  - Ignore it
+  - Replace it with the mean
+  answer: 'Investigate: is it an error or a real, important value?'
+  why: Flag, investigate, decide. Real outliers can be the most important cases.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Data are strongly right-skewed. Which pair of summaries is usually better?
+  options:
+  - Median and interquartile range (IQR)
+  - Mode and range
+  - Maximum and minimum
+  - Mean and standard deviation
+  answer: Median and interquartile range (IQR)
+  why: Median and IQR are not pulled by the long tail; mean and SD are.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Quartiles are Q1 = 20 and Q3 = 50. What is the IQR?
+  options:
+  - '30'
+  - '70'
+  - '50'
+  - '20'
+  answer: '30'
+  why: IQR = Q3 − Q1 = 50 − 20 = 30.

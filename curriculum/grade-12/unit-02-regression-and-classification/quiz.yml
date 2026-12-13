@@ -47,3 +47,36 @@ questions:
   type: short
   question: Why favour explainable models?
   answer: People affected deserve to understand decisions.
+- id: c1
+  lesson: 2
+  type: choice
+  question: What does logistic regression output before a class is chosen?
+  options:
+  - A class name directly
+  - A probability between 0 and 1
+  - A distance
+  - A count
+  answer: A probability between 0 and 1
+  why: It predicts a probability; a threshold (often 0.5) turns it into a class.
+- id: c2
+  lesson: 3
+  type: choice
+  question: Feature A is in metres, feature B in kilometres. A has a bigger coefficient. Is A more important?
+  options:
+  - No, B always matters more
+  - 'Not necessarily: coefficients depend on units; standardise before comparing'
+  - Yes, if positive
+  - Yes, always
+  answer: 'Not necessarily: coefficients depend on units; standardise before comparing'
+  why: Coefficient size depends on the scale of each feature.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Predicting whether a patient will miss a clinic visit (yes or no) is a…
+  options:
+  - clustering task
+  - classification task
+  - time-series task
+  - regression task
+  answer: classification task
+  why: Predicting a category (yes/no) is classification; predicting a number is regression.

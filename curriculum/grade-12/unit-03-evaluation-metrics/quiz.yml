@@ -47,3 +47,36 @@ questions:
   type: short
   question: What capacity limit matters?
   answer: How many cases can actually be followed up.
+- id: c1
+  lesson: 2
+  type: choice
+  question: Only 2% of cases are positive. A model that always says 'negative' has 98% accuracy. Is it good?
+  options:
+  - Yes, if it is fast
+  - Yes, 98% is high
+  - Accuracy is the only metric
+  - 'No: it finds none of the positives (recall 0)'
+  answer: 'No: it finds none of the positives (recall 0)'
+  why: With imbalanced classes, accuracy hides failure. Check recall and precision.
+- id: c2
+  lesson: 2
+  type: choice
+  question: What is the difference between precision and recall?
+  options:
+  - 'Precision: of predicted positives, how many are right. Recall: of real positives, how many were found'
+  - Recall is for regression only
+  - They are the same
+  - Precision is accuracy
+  answer: 'Precision: of predicted positives, how many are right. Recall: of real positives, how many were found'
+  why: They answer different questions and usually trade off against each other.
+- id: c3
+  lesson: 3
+  type: choice
+  question: Lowering the decision threshold from 0.5 to 0.3 usually…
+  options:
+  - raises recall and lowers precision
+  - raises both
+  - changes nothing
+  - lowers recall
+  answer: raises recall and lowers precision
+  why: More cases are called positive, so you find more real positives but with more false alarms.

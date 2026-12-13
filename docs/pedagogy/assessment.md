@@ -3,7 +3,9 @@
 Designed to fit continuous and formative assessment in Nepal's competency-based framework (NCF 2076).
 
 * **Starter quiz** (3 questions, recalled from the last lesson) — ungraded, retrieval practice.
-* **Unit quiz** (`quiz.yml`) — low-stakes, printable; answers in the teacher guide.
+* **Unit quiz** (`quiz.yml`) — low-stakes, printable; answers in the teacher guide. Short-answer questions plus three
+  multiple-choice questions per unit that can be marked automatically. The website has a printable quiz page, an answer
+  key and a Moodle (GIFT) file for every unit.
 * **Unit project** — marked with the four-level rubric below.
 * **Oral check** — 2 minutes per student/group; required because AI tools exist.
 * **Observation checklist** — teacher ticks "I can" statements during activities.
