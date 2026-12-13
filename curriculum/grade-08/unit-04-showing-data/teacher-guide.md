@@ -10,7 +10,7 @@
 | P | Unit project: Graph gallery | 2 periods |
 
 ## Before you start
-* Materials: Graph paper, rulers, coloured pencils; optional computers with CODAP.
+* Materials: Graph paper, rulers, coloured pencils; optional computers with CODAP; printable worksheet `worksheets/w1-draw-and-judge.md` (answer key at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet

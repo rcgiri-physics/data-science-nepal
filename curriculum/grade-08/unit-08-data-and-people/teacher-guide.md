@@ -10,7 +10,7 @@
 | P | Unit project: Our data charter | 2 periods |
 
 ## Before you start
-* Materials: Short case cards (printed), chart paper.
+* Materials: Short case cards (printed), chart paper; printable worksheet `worksheets/w1-case-cards.md` (teacher notes at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet

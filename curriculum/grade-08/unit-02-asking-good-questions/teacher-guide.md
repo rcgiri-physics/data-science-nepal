@@ -10,7 +10,7 @@
 | P | Unit project: Our survey plan | 2 periods |
 
 ## Before you start
-* Materials: Strips of paper with sample questions; ruler and clock for a measurement trial.
+* Materials: Strips of paper with sample questions; ruler and clock for a measurement trial; printable worksheet `worksheets/w1-good-questions.md` (answer key at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet

@@ -10,7 +10,7 @@
 | P | Unit project: What's typical in our class? | 2 periods |
 
 ## Before you start
-* Materials: Calculator, strips of paper for the human-median activity.
+* Materials: Calculator, strips of paper for the human-median activity; printable worksheet `worksheets/w1-summarise-sleep.md` (answer key at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet
