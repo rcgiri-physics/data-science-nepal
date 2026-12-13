@@ -65,6 +65,8 @@ population"):
 Rate for Hill-13: 5,680 ÷ 51,855 × 100 ≈ 11.0%. By count Hill-13 is last; by rate it is **first**: more than one person
 in nine from Hill-13 lives abroad. A planner deciding where migration matters most for families would use the rate.
 
+![Two bar charts of six synthetic districts in the same order. Left, absentee population counts: Terai-09 is far the largest (111,228) and Hill-13 the smallest (5,680). Right, absentee rates: Hill-13 is the highest (11.0%) and Terai-15 the lowest (5.0%). The ranking almost reverses.](figures/counts-versus-rates.svg)
+
 ### Activity (20 min)
 1. Copy the six districts (population and absentee population only).
 2. Rank them by the absentee **count**.
@@ -110,12 +112,7 @@ To compare two (or more) groups fairly:
 | Hill | 5 | 73.1, 76.9, 78.8, 78.9, 82.2 | 78.8 |
 | Terai | 2 | 69.9, 78.1 | 74.0 |
 
-```
-Literacy (%)   60    65    70    75    80    85
-Mountain        ●     ● ●
-Hill                         ●    ● ●●  ●
-Terai                       ●         ●
-```
+![Three dot plots of literacy on one shared number line, one row per belt. Mountain (3 districts) sits between 62 and 67%. Hill (5 districts) sits between 73 and 82%, every one above every Mountain district. Terai (2 districts) has one dot near 70% and one near 78%. A short line marks each group's median.](figures/literacy-by-belt.svg)
 
 Comparison sentence: "In these ten (synthetic) districts, the median literacy in Hill districts (78.8%) is
 12.6 percentage points higher than in Mountain districts (66.2%), and every Hill district is above every Mountain

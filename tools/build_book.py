@@ -147,7 +147,7 @@ def split_numbered(text: str) -> dict[int, str]:
 class Runner:
     """Runs a chapter's code blocks in order (like a notebook) and returns HTML to show under each block."""
 
-    def __init__(self, workdir: Path):
+    def __init__(self, workdir: Path, figure_dir: Path | None = None, figure_url: str = ""):
         import matplotlib
 
         matplotlib.use("Agg")
@@ -157,6 +157,8 @@ class Runner:
         self.plt, self.pd = plt, pd
         plt.show = lambda *a, **k: None
         self.workdir = workdir
+        # Where charts go: inline data URIs (the book, one self-contained HTML file) or PNG files (the website).
+        self.figure_dir, self.figure_url, self.figure_count = figure_dir, figure_url, 0
 
     def start_chapter(self) -> None:
         self.ns: dict = {"__name__": "__book__"}
@@ -197,9 +199,15 @@ class Runner:
             fig = self.plt.figure(num)
             png = io.BytesIO()
             fig.savefig(png, format="png", dpi=110, bbox_inches="tight")
-            data = base64.b64encode(png.getvalue()).decode()
-            parts.append(f'<div class="figure"><img alt="chart produced by the example above" '
-                         f'src="data:image/png;base64,{data}"></div>')
+            if self.figure_dir is not None:
+                self.figure_count += 1
+                name = f"figure-{self.figure_count:02d}.png"
+                self.figure_dir.mkdir(parents=True, exist_ok=True)
+                (self.figure_dir / name).write_bytes(png.getvalue())
+                src = self.figure_url + name
+            else:
+                src = "data:image/png;base64," + base64.b64encode(png.getvalue()).decode()
+            parts.append(f'<div class="figure"><img alt="{html.escape(describe_figure(fig))}" src="{src}"></div>')
         return "\n".join(parts)
 
     def _sql(self, code: str) -> str:
@@ -211,6 +219,64 @@ class Runner:
             if cur.description:
                 result = self.pd.DataFrame(cur.fetchall(), columns=[d[0] for d in cur.description])
         return table_output(result) if result is not None else ""
+
+
+def describe_figure(fig) -> str:
+    """Alt text for a chart drawn by chapter code, built from what the chart says about itself: its kind, title and
+    axis labels. The code block just above it (and its explanation) carries the rest for a screen-reader user."""
+    descriptions = []
+    for ax in fig.get_axes():
+        if not ax.get_visible() or not (ax.lines or ax.patches or ax.collections or ax.images):
+            continue
+        kind = chart_kind(ax)
+        text = kind.capitalize()
+        title = ax.get_title() or ax.get_title("left") or (fig.get_suptitle() if hasattr(fig, "get_suptitle") else "")
+        if title:
+            text += f" titled '{title}'"
+        x, y = ax.get_xlabel(), ax.get_ylabel()
+        if x or y:
+            text += ", showing " + (f"{y} against {x}" if x and y else (y or x))
+        handles, labels = ax.get_legend_handles_labels()
+        labels = [lab for lab in labels if lab and not lab.startswith("_")]
+        if labels:
+            text += " for " + ", ".join(labels[:6]) + (" and more" if len(labels) > 6 else "")
+        descriptions.append(text)
+    if not descriptions:
+        return "Chart drawn by the code example above"
+    return "Chart drawn by the code example above. " + "; ".join(descriptions) + "."
+
+
+def chart_kind(ax) -> str:
+    from matplotlib.patches import Rectangle
+
+    bars = sorted((p for p in ax.patches if isinstance(p, Rectangle) and p.get_height()), key=lambda p: p.get_x())
+    if ax.images:
+        return "heat map"
+    if ax.collections:
+        return "scatter plot"
+    if len(bars) > 1:
+        span = bars[-1].get_x() + bars[-1].get_width() - bars[0].get_x()
+        touching = all(abs(a.get_x() + a.get_width() - b.get_x()) <= 1e-6 * span for a, b in zip(bars, bars[1:]))
+        return "histogram" if touching else "bar chart"
+    short = [line for line in ax.lines if len(line.get_xdata()) <= 2]
+    if len(ax.lines) >= 5 and len(short) >= 0.7 * len(ax.lines):  # whiskers, caps and medians of a box plot
+        return "box plot"
+    return "line chart" if ax.lines else "chart"
+
+
+def inline_images(md_text: str, base: Path) -> str:
+    """Chapters show figures with relative markdown images (figures/x.svg). The book is one HTML file printed from
+    dist/, so embed each image as a data URI."""
+    def repl(m: re.Match) -> str:
+        path = (base / m.group(2)).resolve()
+        if not path.exists():
+            return m.group(0)
+        mime = "image/svg+xml" if path.suffix == ".svg" else f"image/{path.suffix.lstrip('.')}"
+        return f"![{m.group(1)}](data:{mime};base64,{base64.b64encode(path.read_bytes()).decode()})"
+    return IMAGE.sub(repl, md_text)
+
+
+IMAGE = re.compile(r"!\[([^\]]*)\]\((?!https?:|data:)([^)\s]+)\)")
 
 
 def text_output(text: str, max_lines: int = 30) -> str:
@@ -324,6 +390,7 @@ code { background: var(--code); padding: 0 2pt; border-radius: 2pt; }
 .output.error { color: #a33; }
 .rows-note { font-size: 7.5pt; color: var(--muted); margin: 0; }
 .figure img { max-width: 13.5cm; max-height: 9cm; display: block; margin: 2pt 0; }
+p > img { max-width: 15cm; max-height: 10cm; display: block; margin: 4pt 0 8pt; break-inside: avoid; }
 blockquote { margin: 8pt 0; padding: 4pt 10pt; border-left: 3px solid #c9a227; background: #fffaf0; }
 .ref { font-style: italic; }
 a { color: var(--accent); text-decoration: none; }
@@ -352,6 +419,7 @@ def build_html(edition: str, runner: Runner | None, pages: dict[str, int] | None
             raw = item["path"].read_text(encoding="utf-8")
             if item["path"].name == "chapter.md":
                 raw = with_outputs(raw, runner)
+            raw = inline_images(raw, item["path"].parent)
             md_text = shift_headings(raw, item["shift"], item.get("title"))
         body, heads = to_html(md_text, prefix=f"s{k}-")
         bodies.append(body)

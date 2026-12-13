@@ -11,11 +11,22 @@ All notable changes to this course are listed here, newest first. Versions follo
 - Status badges (CI, site, latest release, licences) at the top of the README.
 - Link-preview (Open Graph) tags on the website, using `docs/assets/social-preview.png`.
 - Dependabot updates for GitHub Actions and Python packages, grouped into one monthly PR each.
+- 13 figures in the Grade 8 chapters (Units 4 to 7): dot plots, bar charts, a histogram, the child-mortality line
+  graph, pie versus bar, a truncated-axis example, mean and median, skew shapes, counts versus rates and more. They
+  are drawn by `tools/make_figures.py` from the synthetic tables and the numbers in the chapters, and each has alt text.
+- The website now shows the output of every chapter example (printed text, result tables and 22 charts), as the PDF
+  book already did.
+- Charts drawn by chapter code get alt text built from their kind, title and axis labels, in the book and on the site.
 
 ### Changed
 - The weekly link check now opens an issue (or comments on the open one) when it finds broken links, instead of
   always passing.
 - ROADMAP.md now says the current release is v0.2.0.
+- In Grade 8 Units 4 and 6, three text-drawn charts (made of block characters) are replaced by real figures.
+
+### Fixed
+- Bulleted lists that follow a paragraph line now render as lists on the website instead of running into the
+  paragraph ("Rules: * bars have ... * the value axis ...").
 
 ### Removed
 - `.jupyterlite.doit.db`, a JupyterLite build cache that had been committed by mistake (now in `.gitignore`).
