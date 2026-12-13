@@ -11,3 +11,4 @@ datasets/*/raw/*
 .lite_contents/
 site/
 .local-notes/
+.jupyterlite.doit.db

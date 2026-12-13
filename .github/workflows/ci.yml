@@ -22,3 +22,7 @@ jobs:
         run: python tools/check_notebooks.py
       - name: Code printed in chapters runs
         run: python tools/check_chapter_code.py
+      - name: Grade 8 figures draw and are used with their alt text
+        run: python tools/make_figures.py --check
+      - name: Website builds with chapter output and figures
+        run: python tools/build_site.py

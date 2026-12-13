@@ -1,15 +1,21 @@
 site_name: डेटा विज्ञान / Data Science from Nepal
+site_url: https://rcgiri-physics.github.io/data-science-nepal/
+repo_url: https://github.com/rcgiri-physics/data-science-nepal
 site_description: Free, open Grades 8-12 data science course, built for Nepal and open to learners everywhere (CC BY 4.0)
 docs_dir: .site_src
 site_dir: site
 theme:
   name: material
+  custom_dir: overrides
   features: [navigation.sections, navigation.top, search.suggest, content.code.copy]
   palette:
     - scheme: default
       primary: indigo
+extra_css:
+  - stylesheets/extra.css
 markdown_extensions:
   - tables
+  - attr_list
   - admonition
   - toc:
       permalink: true

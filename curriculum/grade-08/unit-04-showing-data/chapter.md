@@ -41,35 +41,20 @@ put one dot for each case above its value; stack dots that land on the same valu
 * **gaps** and **unusual values** (one student takes 90 minutes?),
 * the **spread** from smallest to largest.
 
+Here is the dot plot of the 20 travel times from the hook:
+
+![Dot plot of 20 students' travel times to school, from 5 to 54 minutes. The dots spread across the whole range with no big gaps; two values (10 and 27 minutes) appear twice.](figures/travel-dot-plot.svg)
+
 **Histogram** — for a numerical variable with many cases. Use the grouped frequency table from Unit 3: one bar per
 class, bars **touching** (because the number line is continuous), height = frequency. Think of it as a dot plot where
 dots are piled into class "buckets".
 
 **Worked example.** From the 36-student class table:
 
-```
-Travel mode (bar chart, counts)
-walk       ██████████████████████████  26
-bus        █████                        5
-bicycle    ███                          3
-motorbike  ██                           2
-           0    5    10   15   20   25
-```
+![Bar chart of how 36 students travel to school, largest first: walk 26, bus 5, bicycle 3, motorbike 2. The walk bar is about five times longer than any other.](figures/travel-mode-bar.svg)
 
-```
-Travel minutes (histogram, classes of 10 minutes)
- 9 |         ██
- 8 |         ██
- 7 |     ██  ██  ██  ██
- 6 |     ██  ██  ██  ██
- 5 |     ██  ██  ██  ██
- 4 |     ██  ██  ██  ██  ██
- 3 |     ██  ██  ██  ██  ██
- 2 | ██  ██  ██  ██  ██  ██
- 1 | ██  ██  ██  ██  ██  ██
-   +------------------------
-     0-  10- 20- 30- 40- 50-
-```
+![Histogram of travel times for 36 students in classes of 10 minutes, bars touching: 0-10 minutes 2 students, 10-20 7, 20-30 9, 30-40 7, 40-50 7, 50-60 4. Most trips take between 10 and 50 minutes.](figures/travel-histogram.svg)
+
 The histogram shows travel times spread quite evenly from 10 to 50 minutes, with few very short or very long trips.
 
 **Every graph needs:** a title that says what and where/when, labelled axes **with units**, a sensible scale with equal
@@ -117,6 +102,8 @@ Plotted as a line graph (years on the x-axis, percent on the y-axis from 0 to 35
 stories in Nepal's history: in 1960 about **one child in three** died before age five; by 2020 about **one in 33**.
 Asking *why* (vaccination, clean water, health posts, mothers' education) is how data lead to real questions.
 
+![Line graph of the share of children in Nepal who die before age five, falling steadily from 33.0% in 1960 to 3.0% in 2020.](figures/child-mortality-line.svg)
+
 **Pie chart** — for **parts of one whole**, when the parts add to 100%. Each slice's angle is its share of 360°:
 
 > angle = (frequency ÷ total) × 360°
@@ -127,6 +114,8 @@ For the class table: walk 26/36 × 360° = 260°, bus 5/36 × 360° = 50°, bicy
 Pie charts work only with a few categories (up to about 5) and when the "whole" makes sense. A bar chart is almost
 always easier to read, because comparing angles is hard for the eye. Use a pie when the message is "this is most of
 the whole".
+
+![The same travel data drawn twice. Left, a pie chart with slices of 260, 50, 30 and 20 degrees for walk, bus, bicycle and motorbike. Right, a bar chart of the same counts (26, 5, 3, 2). The small categories are much easier to compare in the bar chart.](figures/pie-versus-bar.svg)
 
 ### Activity (20 min)
 1. Draw a line graph of the child-mortality table above. Use a y-axis from 0 to 35 with steps of 5.
@@ -173,6 +162,8 @@ because bar length *is* the message.
 * With the axis starting at 48: Ward A bar = 52 − 48 = 4 units, Ward B bar = 50 − 48 = 2 units → looks 2 times
   bigger. (If it started at 49.5, it would look 2.5 ÷ 0.5 = **5 times** bigger.)
 * With the axis starting at 0: 52 vs 50 → Ward A is only 4% bigger.
+
+![Two bar charts of the same numbers: Ward A 52 and Ward B 50 households with taps. Left, the y-axis starts at 48 and Ward A's bar looks twice as tall as Ward B's. Right, the axis starts at 0 and the bars look almost the same, which is honest.](figures/truncated-axis.svg)
 
 ### Activity (20 min)
 1. Your teacher shows four "bad" graphs (from newspapers, social media or drawn on the board).

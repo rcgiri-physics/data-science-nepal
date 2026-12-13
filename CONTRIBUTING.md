@@ -17,6 +17,10 @@ Everyone is welcome — teachers, students, statisticians, translators, develope
 * Follow the lesson anatomy in `docs/pedagogy/lesson-anatomy.md` and the PPDAC headings.
 * Notebooks must run top-to-bottom offline: `python tools/check_notebooks.py`.
 * Run `python tools/validate_dataset_cards.py` before opening a PR.
+* **Figures.** Charts drawn by chapter code appear automatically under the code in the book and on the website.
+  For chapters without code (Grade 8), add a function to `tools/make_figures.py`, run it, and show the SVG with
+  `![alt text](figures/name.svg)`. The alt text says what the chart shows (its numbers and pattern), not just
+  "a bar chart"; `python tools/make_figures.py --check` confirms each figure is drawn and used with its alt text.
 
 ## Review
 One maintainer plus one subject reviewer (teacher or statistician) per PR. Labels:
