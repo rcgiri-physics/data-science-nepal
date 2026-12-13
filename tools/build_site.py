@@ -14,6 +14,7 @@ result tables and charts under each example. Charts are saved as PNG files next 
 from __future__ import annotations
 
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -47,8 +48,30 @@ def stage() -> None:
         # run into the paragraph as "text: * item * item". The book build fixes this the same way.
         text = page.read_text(encoding="utf-8")
         page.write_text(shift_headings(text, 0, None), encoding="utf-8")
+    if "--lite" in sys.argv:
+        add_notebook_buttons()
     if "--no-run" not in sys.argv:
         add_outputs()
+
+
+NOTEBOOK_LINE = re.compile(r"^\*\*Notebook:\*\* `notebooks/([\w-]+\.ipynb)`", re.M)
+
+
+def add_notebook_buttons() -> None:
+    """Put an "Open in JupyterLite" button above each chapter's **Notebook:** line, so learners get to the running
+    notebook in one click. JupyterLite is built into site/lite only with --lite."""
+    for chapter in sorted(STAGE.glob("curriculum/grade-*/unit-*/chapter.md")):
+        unit = chapter.parent.relative_to(STAGE).as_posix()
+
+        def button(m: re.Match) -> str:
+            # chapter.md is served at curriculum/grade-XX/unit-YY/chapter/, four levels below the site root
+            url = f"../../../../lite/notebooks/index.html?path={unit}/notebooks/{m.group(1)}"
+            return (f'[Open the notebook in your browser]({url}){{ .md-button .md-button--primary '
+                    f'title="Runs Python in this browser tab with JupyterLite; the first load downloads about 70 MB" }}'
+                    f"\n\n{m.group(0)}")
+
+        text = chapter.read_text(encoding="utf-8")
+        chapter.write_text(NOTEBOOK_LINE.sub(button, text), encoding="utf-8")
 
 
 def add_outputs() -> None:
