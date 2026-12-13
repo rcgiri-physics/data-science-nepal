@@ -8,3 +8,10 @@ license = { text = "MIT (code); CC-BY-4.0 (content)" }
 
 [project.optional-dependencies]
 dev = ["nbformat", "nbclient", "ipykernel", "mkdocs", "mkdocs-material", "markdown", "pypdf"]
+
+[tool.codespell]
+# Run: pip install codespell && codespell   (CI runs it on every push)
+skip = "*.svg,*.ipynb,*.csv,*.png,*.pdf,./site,./dist,./.site_src,./.lite_contents,./.git"
+# Names and identifiers that are spelled correctly: Sue Sentance (PRIMM), Claus Wilke, Hel Nershing Thapa,
+# MIS (management information systems), "anc" (antenatal care column), and PRIMM's **P**redict / M**ake** markup.
+ignore-words-list = "sentance,claus,hel,mis,anc,redict,ake"
