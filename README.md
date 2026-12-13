@@ -1,5 +1,11 @@
 # डेटा विज्ञान / Data Science from Nepal
 
+[![CI](https://github.com/rcgiri-physics/data-science-nepal/actions/workflows/ci.yml/badge.svg)](https://github.com/rcgiri-physics/data-science-nepal/actions/workflows/ci.yml)
+[![Site](https://github.com/rcgiri-physics/data-science-nepal/actions/workflows/build-site.yml/badge.svg)](https://rcgiri-physics.github.io/data-science-nepal/)
+[![Latest release](https://img.shields.io/github/v/release/rcgiri-physics/data-science-nepal)](https://github.com/rcgiri-physics/data-science-nepal/releases/latest)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-lightgrey)](https://github.com/rcgiri-physics/data-science-nepal/blob/main/LICENSE-CONTENT.md)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](https://github.com/rcgiri-physics/data-science-nepal/blob/main/LICENSE-CODE)
+
 *A free, open data science course: built for Nepal's schools, open to learners everywhere.*
 
 [**Read online**](https://rcgiri-physics.github.io/data-science-nepal/) · [**Download the PDF book**](https://github.com/rcgiri-physics/data-science-nepal/releases/latest) · [**Teachers start here**](docs/for-teachers/) · [**Contribute**](CONTRIBUTING.md)

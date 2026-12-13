@@ -1,0 +1,46 @@
+# Changelog
+
+All notable changes to this course are listed here, newest first. Versions follow the releases on
+[GitHub](https://github.com/rcgiri-physics/data-science-nepal/releases). What is planned next is in
+[ROADMAP.md](ROADMAP.md).
+
+## Unreleased
+
+### Added
+- This changelog.
+- Status badges (CI, site, latest release, licences) at the top of the README.
+- Link-preview (Open Graph) tags on the website, using `docs/assets/social-preview.png`.
+- Dependabot updates for GitHub Actions and Python packages, grouped into one monthly PR each.
+
+### Changed
+- The weekly link check now opens an issue (or comments on the open one) when it finds broken links, instead of
+  always passing.
+- ROADMAP.md now says the current release is v0.2.0.
+
+### Removed
+- `.jupyterlite.doit.db`, a JupyterLite build cache that had been committed by mistake (now in `.gitignore`).
+
+## v0.2.0 (2026-10-12): Data Science from Nepal, the book
+
+### Added
+- All 40 chapters expanded (about 92,000 words) with worked examples, common mistakes, unit summaries, graded practice
+  exercises with answers, and exercises with real data.
+- The book in two editions, student and teacher, built as PDFs by `tools/build_book.py` and attached to the release.
+- A teaching handbook (`book/teaching/`), an "After Grade 12" part (`book/beyond/`), appendices and an expanded glossary.
+- A directory of 20 free real datasets with licences and offline fallbacks (`docs/datasets/free-datasets.md`).
+- CI checks that the code printed in chapters runs, and a workflow that builds the book PDFs.
+- Full check-question sets for every unit quiz, and real-data pointer cells in the notebooks.
+- Social preview image, README quick links and an originality check (`docs/originality-check.md`).
+
+### Changed
+- Display title is now "Data Science from Nepal", and the course is open to learners everywhere.
+- AI assistance in drafting is disclosed in the README.
+
+## v0.1.0 (2026-10-08): first release
+
+### Added
+- 40 units across Grades 8 to 12 (123 lessons) with teacher guides, projects, quizzes and 28 runnable notebooks.
+- Flagship units Grade 8 Unit 1 and Grade 9 Unit 3, with Nepali chapters and worksheets.
+- Dataset cards with licences, synthetic practice tables, an offline school bundle, the website and in-browser Python
+  (JupyterLite).
+- Capstone kit, Beyond-Grade-12 chapter, teacher training outline, pilot protocol, and CDC alignment documents.
