@@ -7,6 +7,7 @@ All notable changes to this course are listed here, newest first. Versions follo
 ## Unreleased
 
 ### Added
+- A spell check (codespell) in CI, configured in `pyproject.toml`.
 - This changelog.
 - Status badges (CI, site, latest release, licences) at the top of the README.
 - Link-preview (Open Graph) tags on the website, using `docs/assets/social-preview.png`.
