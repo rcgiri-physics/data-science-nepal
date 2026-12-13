@@ -10,7 +10,7 @@
 | P | Unit project: Collect our class data | 2 periods |
 
 ## Before you start
-* Materials: Tally sheets, printed consent line, class roll for codes.
+* Materials: Tally sheets, printed consent line, class roll for codes; printable worksheet `worksheets/w1-tally-and-frequency.md` (answer key at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet

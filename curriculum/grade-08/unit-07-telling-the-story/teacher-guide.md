@@ -10,7 +10,7 @@
 | P | Unit project: Our class, our school poster | 2 periods |
 
 ## Before you start
-* Materials: Poster paper, markers, sticky notes for feedback.
+* Materials: Poster paper, markers, sticky notes for feedback; printable worksheet `worksheets/w1-poster-planner.md` (teacher notes at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet

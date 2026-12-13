@@ -10,7 +10,7 @@
 | P | Unit project: Two places, fair comparison | 2 periods |
 
 ## Before you start
-* Materials: Printed extract of the (synthetic) district table: 10 districts; calculators.
+* Materials: Printed extract of the (synthetic) district table: 10 districts; calculators; printable worksheet `worksheets/w1-counts-and-rates.md` (answer key at the end).
 * Read `docs/pedagogy/lesson-anatomy.md` and `docs/pedagogy/ai-use-policy.md`.
 
 ## If you have no computers / no internet

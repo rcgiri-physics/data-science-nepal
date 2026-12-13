@@ -7,6 +7,8 @@ All notable changes to this course are listed here, newest first. Versions follo
 ## Unreleased
 
 ### Added
+- Printable worksheets with answer keys for Grade 8 Units 2 to 8 (Unit 1 already had two), so every no-code
+  Grade 8 unit can run without computers. Each teacher guide lists its worksheet under Materials.
 - A self-check table before the practice exercises in every chapter (book and website), built from the chapter's own
   "I can…" goals, with Yes / Nearly / Not yet boxes and what to do for each Not yet.
 - 120 multiple-choice questions (3 per unit), each built around a common misconception from the teacher guide, with
