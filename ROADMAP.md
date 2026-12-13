@@ -2,13 +2,17 @@
 
 Where the project is heading and where contributors can help. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Available now (v0.1.0)
+## Available now (v0.2.0)
+
+Everything below is in the current release. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
+### First released in v0.1.0
 * 40 units (Grades 8–12), 123 lessons, with teacher guides, projects, quizzes and 28 runnable notebooks.
 * Grade 8 Unit 1 and Grade 9 Unit 3 are the flagship units, with Nepali chapters and worksheets.
 * Dataset cards with licences, synthetic practice tables, offline school bundle, website and in-browser Python.
 * Capstone kit, Beyond-Grade-12 chapter, teacher training outline, pilot protocol.
 
-## Added in October 2026
+### Added in v0.2.0 (October 2026)
 * All 40 chapters expanded (≈ 92,000 words): explanations with worked examples, runnable code checked in CI, common
   mistakes, unit summaries, graded practice exercises with answers, and exercises with real data.
 * A directory of 20 free real datasets with licences and offline fallbacks (`docs/datasets/free-datasets.md`).

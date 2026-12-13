@@ -4,12 +4,32 @@ on:
     - cron: "0 3 * * 1"
   workflow_dispatch:
 
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   links:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: lycheeverse/lychee-action@v2
+      - id: lychee
+        uses: lycheeverse/lychee-action@v2
         with:
           args: --no-progress --exclude-mail "**/*.md"
+          output: lychee/out.md
           fail: false
+      # Broken links open one issue (or comment on the open one) instead of passing silently.
+      - name: Report broken links in an issue
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create broken-links --color d73a4a --description "Found by the weekly link check" --force
+          n=$(gh issue list --label broken-links --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file lychee/out.md
+          else
+            gh issue create --title "Broken links found by the weekly link check" \
+              --label broken-links --body-file lychee/out.md
+          fi
