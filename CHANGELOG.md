@@ -16,6 +16,8 @@ All notable changes to this course are listed here, newest first. Versions follo
   are drawn by `tools/make_figures.py` from the synthetic tables and the numbers in the chapters, and each has alt text.
 - The website now shows the output of every chapter example (printed text, result tables and 22 charts), as the PDF
   book already did.
+- An "Open the notebook in your browser" button on each of the 28 chapters that has a notebook, linking straight to
+  that notebook in the site's JupyterLite.
 - Charts drawn by chapter code get alt text built from their kind, title and axis labels, in the book and on the site.
 
 ### Changed
