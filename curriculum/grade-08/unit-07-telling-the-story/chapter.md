@@ -105,6 +105,8 @@ most will walk on. So design for the 10-second reader first and the 2-minute rea
 * **One or two graphs**, not six. Each graph earns its place by supporting the claim.
 * **Captions** under each graph: one sentence saying what to notice.
 * **Highlight** the important part (one bar in a strong colour, others grey).
+
+![The travel-mode bar chart drawn twice. Left, every bar a different bright colour, with no title that makes a claim. Right, the walk bar in a strong blue and the others grey, under the headline 'Most of our class walks to school': the message is clear at a glance.](figures/highlight-one-bar.svg)
 * **Big text**, few words, plenty of empty space. If you need a paragraph, it belongs in the report, not the poster.
 * **Source and date** always; and a box for **what we cannot say** (the limitations).
 * **Accessible colours:** about 1 in 12 boys cannot tell red from green; use dark/light or blue/orange.

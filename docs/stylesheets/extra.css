@@ -1,0 +1,9 @@
+/* Output of the chapter examples, written into the pages by tools/build_site.py (same look as the book). */
+.output { border-left: 3px solid #9ab; margin: -0.4rem 0 1rem 0.4rem; padding: 0.1rem 0 0.1rem 0.7rem; }
+.output::before { content: "Output"; display: block; font-size: 0.6rem; color: #789; text-transform: uppercase;
+  letter-spacing: 0.05em; }
+.output pre { margin: 0.2rem 0; }
+.output table.result { font-family: var(--md-code-font-family); font-size: 0.65rem; }
+.output.error { color: #a33; }
+.rows-note { font-size: 0.65rem; color: var(--md-default-fg-color--light); margin: 0; }
+.figure img, .md-typeset p > img { max-width: 100%; height: auto; display: block; margin: 0.4rem 0 0.8rem; }

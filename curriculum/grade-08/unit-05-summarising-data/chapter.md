@@ -59,6 +59,8 @@ modal travel mode in our class is "walk".
 Mean and median are almost the same here, because the dot plot is roughly **symmetric**: no extreme values pull one
 side.
 
+![Dot plot of all 36 travel times, from 5 to 54 minutes, with the mean (29.7 minutes) and median (29.5 minutes) marked as two vertical lines almost on top of each other, because the dots are spread roughly evenly on both sides.](figures/travel-mean-median.svg)
+
 ### Activity (20 min)
 1. Compute mean, median, mode and range for the pocket-money list (check: 40, 30, 20, 70).
 2. Take the class's own `travel_minutes` (or the 36 values above). Sort them on a strip of paper, then find all four.
@@ -94,11 +96,15 @@ height of 1,550 cm). Either way, they affect the mean far more than the median.
 Nine of the ten families earn far less than the "average". The mean is pulled up by one value; the median ignores
 how far away the extreme value is and only cares that it is on the high side.
 
+![Dot plot of ten family incomes: nine dots stacked at 15,000 rupees and one far to the right at 300,000. The median line sits on the stack at 15,000; the mean line is at 43,500, to the right of every family but one.](figures/income-outlier.svg)
+
 When a dot plot or histogram has a **long tail** on one side, the data are **skewed**:
 * **Right-skewed** (long tail to the right, towards big values): incomes, land owned, distance to school, house prices,
   earthquake magnitudes. Mean > median.
 * **Left-skewed** (long tail to the left): marks on an easy test (most score high, a few very low). Mean < median.
 * **Symmetric**: mean ≈ median.
+
+![Three example histograms side by side. Left-skewed: most values high with a tail to the left, mean below median. Symmetric: a hump in the middle, mean and median together. Right-skewed: most values low with a long tail to the right, mean above median. The data are invented to show the shapes.](figures/skew-shapes.svg)
 
 **Which summary to report**
 
@@ -146,6 +152,8 @@ share a mean and be very different:
 
 In Class A everyone sleeps about 8 hours. In Class B half the students sleep too little and half sleep a lot. A
 health worker would worry about Class B, and the mean alone would hide that.
+
+![Two dot plots on one number line of hours of sleep. Class A (7, 8, 8, 9) is bunched close to 8. Class B (5, 6, 10, 11) is split into two groups far from 8. Both classes have a mean of 8 hours, marked by a line.](figures/same-mean-different-spread.svg)
 
 The **range** is easy but uses only the two most extreme values, so one outlier can make it huge. In Grade 10 you
 will learn better measures of spread (interquartile range and standard deviation). For now: **always look at the

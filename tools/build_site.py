@@ -6,13 +6,21 @@ copy in .site_src/ and build from there.
 Usage:
     python tools/build_site.py            # builds site/
     python tools/build_site.py --lite     # also builds JupyterLite into site/lite (needs jupyterlite-core + pyodide kernel)
+    python tools/build_site.py --no-run   # do not run chapter code (faster drafts; pages show code without output)
+
+Like the book, the site runs the Python and SQL examples in each chapter on the synthetic data and shows their output,
+result tables and charts under each example. Charts are saved as PNG files next to the staged chapter.
 """
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
+
+from build_book import Runner, shift_headings, with_outputs
 
 ROOT = Path(__file__).resolve().parent.parent
 STAGE = ROOT / ".site_src"
@@ -34,6 +42,30 @@ def stage() -> None:
         shutil.copy(ROOT / f, STAGE / f)
     # README.md is the site home
     (STAGE / "index.md").write_text((ROOT / "README.md").read_text(encoding="utf-8"), encoding="utf-8")
+    for page in STAGE.rglob("*.md"):
+        # python-markdown needs a blank line before a list that follows a paragraph line; without it the bullets
+        # run into the paragraph as "text: * item * item". The book build fixes this the same way.
+        text = page.read_text(encoding="utf-8")
+        page.write_text(shift_headings(text, 0, None), encoding="utf-8")
+    if "--no-run" not in sys.argv:
+        add_outputs()
+
+
+def add_outputs() -> None:
+    """Run each staged chapter's examples and write their output (text, tables, charts) into the page."""
+    old_cwd = Path.cwd()
+    with tempfile.TemporaryDirectory() as tmp:
+        workdir = Path(tmp)
+        for csv in (ROOT / "datasets").glob("*/clean/*.csv"):
+            shutil.copy(csv, workdir / csv.name)
+        try:
+            for chapter in sorted(STAGE.glob("curriculum/grade-*/unit-*/chapter.md")):
+                # chapter.md is served at .../chapter/, so "../" is the unit folder
+                runner = Runner(workdir, figure_dir=chapter.parent / "chapter-output", figure_url="../chapter-output/")
+                text = chapter.read_text(encoding="utf-8")
+                chapter.write_text(with_outputs(text, runner), encoding="utf-8")
+        finally:
+            os.chdir(old_cwd)
 
 
 def main() -> int:
