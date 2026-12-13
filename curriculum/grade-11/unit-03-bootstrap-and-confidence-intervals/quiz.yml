@@ -47,3 +47,36 @@ questions:
   type: short
   question: Is a 95% interval where 95% of the data lie?
   answer: 'No: it concerns the uncertainty of the estimate.'
+- id: c1
+  lesson: 3
+  type: choice
+  question: A 95% confidence interval for mean birth weight is 2.9 to 3.1 kg. What does it describe?
+  options:
+  - The range of all birth weights
+  - The uncertainty in our estimate of the mean
+  - 95% of babies weigh between 2.9 and 3.1 kg
+  - The exact true mean
+  answer: The uncertainty in our estimate of the mean
+  why: A confidence interval is about the estimate, not about individual values.
+- id: c2
+  lesson: 2
+  type: choice
+  question: What does bootstrapping do?
+  options:
+  - Makes the sample bigger and more accurate
+  - Collects new data
+  - Resamples the same sample many times to see how much the estimate varies
+  - Removes outliers
+  answer: Resamples the same sample many times to see how much the estimate varies
+  why: It reveals the variability of this sample's estimate; it adds no new information.
+- id: c3
+  lesson: 1
+  type: choice
+  question: If you take a bigger random sample, the interval for the mean usually…
+  options:
+  - gets narrower
+  - disappears
+  - gets wider
+  - stays the same
+  answer: gets narrower
+  why: More data means less sampling variation, so a narrower interval.

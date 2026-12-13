@@ -62,3 +62,36 @@ questions:
   type: short
   question: SQL twin?
   answer: GROUP BY with aggregates.
+- id: c1
+  lesson: 2
+  type: choice
+  question: Which line keeps only Hill districts?
+  options:
+  - df[df.belt == 'Hill']
+  - df.belt('Hill')
+  - df[df.belt = 'Hill']
+  - df == 'Hill'
+  answer: df[df.belt == 'Hill']
+  why: Filtering needs a comparison (==) inside the square brackets.
+- id: c2
+  lesson: 3
+  type: choice
+  question: You run df.sort_values('population') and then print df. Why is df not sorted?
+  options:
+  - sort_values is broken
+  - You must sort twice
+  - Tables cannot be sorted
+  - It returns a new sorted table; df changes only if you assign it back
+  answer: It returns a new sorted table; df changes only if you assign it back
+  why: Most pandas methods return a new table. Write df = df.sort_values('population') to keep the result.
+- id: c3
+  lesson: 4
+  type: choice
+  question: What does df.groupby('belt')['literacy_pct'].mean() give?
+  options:
+  - The mean literacy of the whole table
+  - One mean literacy value for each belt
+  - A sorted list of districts
+  - The number of districts per belt
+  answer: One mean literacy value for each belt
+  why: groupby splits the table by belt, then mean is computed within each group.

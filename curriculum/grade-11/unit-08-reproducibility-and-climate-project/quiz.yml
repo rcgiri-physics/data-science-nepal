@@ -47,3 +47,36 @@ questions:
   type: short
   question: What do you disclose?
   answer: AI help used, data licence and source.
+- id: c1
+  lesson: 1
+  type: choice
+  question: You save files as final.ipynb, final_v2.ipynb, final_REAL.ipynb. What is a better way?
+  options:
+  - Emailing files to yourself
+  - One file, never saved
+  - Version control (Git) with commits that say what changed
+  - More file names
+  answer: Version control (Git) with commits that say what changed
+  why: Git keeps every version and a message explaining each change.
+- id: c2
+  lesson: 2
+  type: choice
+  question: You set random_state=42 in your analysis. What does it guarantee?
+  options:
+  - The model is accurate
+  - Nothing
+  - Running the code again gives the same result
+  - The result is true
+  answer: Running the code again gives the same result
+  why: A seed makes randomness repeatable, not correct.
+- id: c3
+  lesson: 2
+  type: choice
+  question: Which file helps someone else install the same Python packages you used?
+  options:
+  - notes.txt
+  - requirements.txt (or environment.yml)
+  - README.png
+  - final.ipynb
+  answer: requirements.txt (or environment.yml)
+  why: Listing packages and versions lets others rebuild your environment.

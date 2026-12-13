@@ -47,3 +47,36 @@ questions:
   type: short
   question: A blank cell means…
   answer: 'Missing: record it as missing and mention it; don''t guess.'
+- id: c1
+  lesson: 1
+  type: choice
+  question: Why should a class survey table use codes like S01 instead of names?
+  options:
+  - To protect people's privacy, even in a small class
+  - Spreadsheets cannot store names
+  - Codes are shorter to type
+  - Names are not data
+  answer: To protect people's privacy, even in a small class
+  why: Even in a small group, names let anyone see a person's answers. Codes protect them.
+- id: c2
+  lesson: 3
+  type: choice
+  question: A column of travel times has '25', '1 hour' and '40 min'. What is the problem?
+  options:
+  - The numbers are too big
+  - Times should be written in words
+  - Units are mixed, so values cannot be compared or added
+  - There are too few values
+  answer: Units are mixed, so values cannot be compared or added
+  why: One column, one unit. Convert everything to minutes and write the unit in the column name.
+- id: c3
+  lesson: 2
+  type: choice
+  question: A tally shows two complete gates of five (four strokes crossed by a fifth) and then two single strokes. What is the count?
+  options:
+  - '7'
+  - '12'
+  - '10'
+  - '22'
+  answer: '12'
+  why: Each full group is 5, so 5 + 5 + 2 = 12.

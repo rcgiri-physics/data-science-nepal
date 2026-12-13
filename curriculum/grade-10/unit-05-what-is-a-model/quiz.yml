@@ -47,3 +47,36 @@ questions:
   type: short
   question: Who should decide?
   answer: People accountable for the outcome, not the model alone.
+- id: c1
+  lesson: 2
+  type: choice
+  question: A model scores 99% on the data it was trained on. What does that tell you about new data?
+  options:
+  - It is perfect
+  - 'Not much: test it on data it has not seen'
+  - It will also score 99%
+  - It will score 0%
+  answer: 'Not much: test it on data it has not seen'
+  why: A model can memorise training data. Only unseen test data shows how well it generalises.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Why compare a model with a baseline (for example, always guess the most common class)?
+  options:
+  - To see whether the model adds anything beyond a trivial guess
+  - Baselines are always better
+  - It is not needed
+  - To make the model faster
+  answer: To see whether the model adds anything beyond a trivial guess
+  why: A model that cannot beat a simple baseline is not useful.
+- id: c3
+  lesson: 3
+  type: choice
+  question: What does a model like k-NN actually 'know'?
+  options:
+  - Everything on the internet
+  - Patterns in the past data it was given
+  - It understands the world
+  - The correct answer for every case
+  answer: Patterns in the past data it was given
+  why: Models find patterns in data; they do not understand.

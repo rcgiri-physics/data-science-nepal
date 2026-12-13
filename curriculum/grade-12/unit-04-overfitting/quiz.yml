@@ -47,3 +47,36 @@ questions:
   type: short
   question: Is overfitting only a polynomial problem?
   answer: 'No: all flexible models can overfit.'
+- id: c1
+  lesson: 1
+  type: choice
+  question: A degree-12 polynomial has zero training error but large test error. This is…
+  options:
+  - a perfect model
+  - overfitting
+  - underfitting
+  - a baseline
+  answer: overfitting
+  why: The model memorised noise in the training data.
+- id: c2
+  lesson: 2
+  type: choice
+  question: How should you choose model complexity?
+  options:
+  - Pick at random
+  - Pick the lowest training error
+  - Pick the most complex model
+  - Compare validation scores and choose the simplest model that does well
+  answer: Compare validation scores and choose the simplest model that does well
+  why: Validation data shows how complexity affects performance on unseen data.
+- id: c3
+  lesson: 3
+  type: choice
+  question: A simple model and a complex model score about the same on validation data. Which should you prefer?
+  options:
+  - The complex one, it looks better
+  - Neither
+  - 'The simple one: easier to explain and less likely to overfit'
+  - Whichever trained longer
+  answer: 'The simple one: easier to explain and less likely to overfit'
+  why: When scores tie, simpler models are usually more robust and explainable.

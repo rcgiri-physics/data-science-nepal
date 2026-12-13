@@ -47,3 +47,36 @@ questions:
   type: short
   question: Write one rule for our class data charter.
   answer: e.g. never share names; always ask consent.
+- id: c1
+  lesson: 2
+  type: choice
+  question: A table has no names, but shows 'the only Grade 8 girl from Ward 3 who cycles'. Is it safe to share?
+  options:
+  - Yes, it has no names
+  - Only if the teacher agrees
+  - Yes, if it is printed
+  - 'No: a small group can still identify a person'
+  answer: 'No: a small group can still identify a person'
+  why: Removing names is not enough when a combination of details points to one person.
+- id: c2
+  lesson: 1
+  type: choice
+  question: A survey about phone use is done only online. Who is most likely to be missing?
+  options:
+  - People with smartphones
+  - People without internet or a phone
+  - Teachers
+  - Nobody
+  answer: People without internet or a phone
+  why: How data are collected decides who answers. An online survey misses people who are offline.
+- id: c3
+  lesson: 3
+  type: choice
+  question: Which statement about data is most accurate?
+  options:
+  - Data from the government are always complete
+  - Data are always neutral facts
+  - Numbers cannot be unfair
+  - Who collects data, what they ask and who answers all shape the data
+  answer: Who collects data, what they ask and who answers all shape the data
+  why: Choices made when collecting data affect what the data can show.

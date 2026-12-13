@@ -47,3 +47,36 @@ questions:
   type: short
   question: What does one row represent?
   answer: One student.
+- id: c1
+  lesson: 1
+  type: choice
+  question: Ward number (1, 2, 3 …) is recorded for each household. What kind of variable is it?
+  options:
+  - Not data, because it never changes
+  - 'Categorical: it is a label for a place'
+  - Numerical, because it is a number
+  - Numerical, because you can find its mean
+  answer: 'Categorical: it is a label for a place'
+  why: A ward number names a place. Adding or averaging ward numbers has no meaning, so it is categorical.
+- id: c2
+  lesson: 3
+  type: choice
+  question: In a tidy class table, what does one row show?
+  options:
+  - One student (one case)
+  - One question of the survey
+  - The total for the class
+  - One variable, such as height
+  answer: One student (one case)
+  why: Rows are cases (one student each); columns are variables.
+- id: c3
+  lesson: 1
+  type: choice
+  question: Which of these is NOT data?
+  options:
+  - Daily rainfall in mm
+  - Names of rivers in a district
+  - A blank survey form nobody filled in
+  - Students' favourite colours
+  answer: A blank survey form nobody filled in
+  why: Data are recorded facts or observations. Words and colours count; an empty form records nothing yet.

@@ -82,3 +82,36 @@ questions:
   type: short
   question: How can you make queries reusable?
   answer: Save them in a notebook with comments.
+- id: c1
+  lesson: 3
+  type: choice
+  question: You want belts whose average literacy is above 75. Which clause filters the groups?
+  options:
+  - WHERE AVG(literacy_pct) > 75
+  - ORDER BY literacy_pct > 75
+  - LIMIT 75
+  - HAVING AVG(literacy_pct) > 75
+  answer: HAVING AVG(literacy_pct) > 75
+  why: WHERE filters rows before grouping and cannot use aggregates. HAVING filters groups after GROUP BY.
+- id: c2
+  lesson: 1
+  type: choice
+  question: Which query is written correctly?
+  options:
+  - SELECT * FROM districts WHERE belt = 'Terai'
+  - SELECT districts WHERE belt = 'Terai'
+  - SELECT * FROM districts WHERE belt == "Terai"
+  - SELECT * FROM districts WHERE belt = Terai
+  answer: SELECT * FROM districts WHERE belt = 'Terai'
+  why: Text values go in single quotes, and SELECT needs a column list and FROM.
+- id: c3
+  lesson: 4
+  type: choice
+  question: What does a JOIN need to combine two tables correctly?
+  options:
+  - A shared key column, such as district_id
+  - The same number of rows
+  - The same column names in both
+  - Tables sorted the same way
+  answer: A shared key column, such as district_id
+  why: Rows are matched on a key. Matching on names is fragile because spellings differ.

@@ -47,3 +47,36 @@ questions:
   type: short
   question: Why avoid saying only 'good' or 'bad'?
   answer: It does not help the person improve.
+- id: c1
+  lesson: 1
+  type: choice
+  question: Which is the best headline for a data poster?
+  options:
+  - Our data
+  - Graphs about sleep
+  - Most of our class sleeps less than 8 hours
+  - Sleep survey
+  answer: Most of our class sleeps less than 8 hours
+  why: A headline should state the claim, not just the topic.
+- id: c2
+  lesson: 1
+  type: choice
+  question: You asked 10 classmates and 7 like momo. Which claim does the data support?
+  options:
+  - 7 of the 10 classmates we asked like momo
+  - All students in Nepal love momo
+  - 70% of the school likes momo
+  - Momo is the best food
+  answer: 7 of the 10 classmates we asked like momo
+  why: A claim must not go beyond who was asked.
+- id: c3
+  lesson: 2
+  type: choice
+  question: On a poster, how should you make the most important bar stand out?
+  options:
+  - Make it 3D
+  - Make that bar a strong colour and the others grey
+  - Remove the axis
+  - Use a different bright colour for every bar
+  answer: Make that bar a strong colour and the others grey
+  why: Highlighting one bar and greying the rest shows the reader where to look.

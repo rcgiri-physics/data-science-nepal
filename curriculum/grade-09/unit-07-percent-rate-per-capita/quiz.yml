@@ -47,3 +47,36 @@ questions:
   type: short
   question: Fair headline wording?
   answer: State 'percentage points' for the difference.
+- id: c1
+  lesson: 2
+  type: choice
+  question: To find the enrolment rate of girls, which denominator is right?
+  options:
+  - All students enrolled
+  - The whole population
+  - Boys enrolled
+  - Girls of school age
+  answer: Girls of school age
+  why: 'A rate divides by the group the count comes from: girls enrolled ÷ girls of school age.'
+- id: c2
+  lesson: 1
+  type: choice
+  question: 45 births per 1,000 people is the same as…
+  options:
+  - 45%
+  - 0.45%
+  - 4.5%
+  - 450 per 100
+  answer: 4.5%
+  why: 45 ÷ 1,000 = 0.045 = 4.5 per 100 = 4.5%.
+- id: c3
+  lesson: 3
+  type: choice
+  question: A rate falls from 20% to 15%. How much has it fallen?
+  options:
+  - 5 percentage points, which is a 25% fall
+  - 5% and 5 percentage points mean the same here
+  - 25 percentage points
+  - 15%
+  answer: 5 percentage points, which is a 25% fall
+  why: 20 − 15 = 5 percentage points. Relative to the start, 5 ÷ 20 = 25%.

@@ -47,3 +47,36 @@ questions:
   type: short
   question: What do these tell us that the means alone do not?
   answer: B is much more spread out.
+- id: c1
+  lesson: 1
+  type: choice
+  question: 'Travel minutes: 10, 12, 18, 20, 27, 31. What is the median?'
+  options:
+  - '20'
+  - '19.7'
+  - '18'
+  - '19'
+  answer: '19'
+  why: 'With an even count, the median is the mean of the two middle values: (18 + 20) ÷ 2 = 19. 19.7 is the mean.'
+- id: c2
+  lesson: 2
+  type: choice
+  question: Nine families earn Rs 15,000 a month and one earns Rs 300,000. Which number describes a typical family best?
+  options:
+  - The largest value
+  - The range, Rs 285,000
+  - The median, Rs 15,000
+  - The mean, Rs 43,500
+  answer: The median, Rs 15,000
+  why: One extreme value drags the mean up. The median is not pulled by it.
+- id: c3
+  lesson: 1
+  type: choice
+  question: What is the mode of 4, 7, 7, 9, 12?
+  options:
+  - 12, the biggest value
+  - 8, the range
+  - 7.8, the mean
+  - 7, the most frequent value
+  answer: 7, the most frequent value
+  why: The mode is the most frequent value, not the biggest.

@@ -47,3 +47,36 @@ questions:
   type: short
   question: Is Django required?
   answer: 'No: optional stretch.'
+- id: c1
+  lesson: 1
+  type: choice
+  question: Which chart title is an action title that fits the data honestly?
+  options:
+  - Migration is destroying our villages
+  - Province 6 has the highest share of people abroad (synthetic data)
+  - Chart 3
+  - Absentee population by province
+  answer: Province 6 has the highest share of people abroad (synthetic data)
+  why: An action title states the finding, and stays within what the chart shows.
+- id: c2
+  lesson: 2
+  type: choice
+  question: Should a one-page memo show the uncertainty in your estimate?
+  options:
+  - Only if asked
+  - 'Yes: showing it honestly makes the memo more credible'
+  - Only in an appendix nobody reads
+  - No, it makes you look less sure
+  answer: 'Yes: showing it honestly makes the memo more credible'
+  why: Readers trust analysts who are open about uncertainty.
+- id: c3
+  lesson: 1
+  type: choice
+  question: You have 8 charts for a 3-minute talk. What should you do?
+  options:
+  - Show none
+  - Show all 8 quickly
+  - Choose the one or two charts that support the main message
+  - Put them all on one slide
+  answer: Choose the one or two charts that support the main message
+  why: Each chart must earn its place.

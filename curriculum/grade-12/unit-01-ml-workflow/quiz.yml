@@ -47,3 +47,36 @@ questions:
   type: short
   question: What if the model barely beats baseline?
   answer: It adds little; reconsider features or the task.
+- id: c1
+  lesson: 3
+  type: choice
+  question: Why must the test set stay unused until the very end?
+  options:
+  - It does not matter
+  - If you tune on it, it is no longer unseen and the score is too optimistic
+  - To save time
+  - Test sets are smaller
+  answer: If you tune on it, it is no longer unseen and the score is too optimistic
+  why: Use a validation set (or cross-validation) for choices; keep the test set for one final check.
+- id: c2
+  lesson: 2
+  type: choice
+  question: What is the first model to try for a classification task?
+  options:
+  - The most complex neural network
+  - A simple baseline, such as always predicting the most common class
+  - No model
+  - A random guess with a seed
+  answer: A simple baseline, such as always predicting the most common class
+  why: A baseline sets the bar every real model has to beat.
+- id: c3
+  lesson: 1
+  type: choice
+  question: Which is a well-defined ML task?
+  options:
+  - Predict whether a student will need extra maths support next term, from this term's records
+  - Find patterns
+  - Use AI on our school data
+  - Make the school better
+  answer: Predict whether a student will need extra maths support next term, from this term's records
+  why: A clear task names what is predicted, from what, and for whom.

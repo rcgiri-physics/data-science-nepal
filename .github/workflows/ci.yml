@@ -20,6 +20,8 @@ jobs:
         run: python tools/validate_dataset_cards.py
       - name: Units are complete
         run: python tools/check_units.py
+      - name: Quizzes are valid (multiple-choice answers match an option)
+        run: python tools/quizzes.py --check
       - name: Notebooks run top to bottom offline
         run: python tools/check_notebooks.py
       - name: Code printed in chapters runs
